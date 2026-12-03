@@ -645,6 +645,8 @@ section {
 }
 
 .realisation-card {
+    position: relative;
+    cursor: pointer;
     border: var(--border);
     background: var(--blanc);
     display: flex;
@@ -778,9 +780,18 @@ section {
     transition: color 0.15s, border-color 0.15s;
 }
 
-.realisation-link:hover {
+.realisation-link:hover,
+.realisation-card:hover .realisation-link {
     color: var(--bleu);
     border-color: var(--bleu);
+}
+
+/* Le lien couvre toute la carte : un clic n'importe où ouvre le projet */
+.realisation-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
 }
 
 /* INTERVENANT */

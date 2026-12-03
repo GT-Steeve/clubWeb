@@ -81,6 +81,7 @@ v2.00.6 = rework vidéo de transition avec quizz intégré (appliqué uniqument 
 v2.00.7 = ajout branche cours
 v2.01.0 = ajout projet college eleve
 v2.01.1 = ajout miniature realisation élève
+v2.01.2 = Affichez le projet en cliquant sur la carte
 
 Lien du projet
 https://gt-steeve.github.io/clubWeb/
