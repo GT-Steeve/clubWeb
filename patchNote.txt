@@ -80,6 +80,7 @@ v2.00.5 = rework badge Cours
 v2.00.6 = rework vidéo de transition avec quizz intégré (appliqué uniqument sur le 1er comme le badge)
 v2.00.7 = ajout branche cours
 v2.01.0 = ajout projet college eleve
+v2.01.1 = ajout miniature realisation élève
 
 Lien du projet
 https://gt-steeve.github.io/clubWeb/
