@@ -82,6 +82,7 @@ v2.00.7 = ajout branche cours
 v2.01.0 = ajout projet college eleve
 v2.01.1 = ajout miniature realisation élève
 v2.01.2 = Affichez le projet en cliquant sur la carte
+v2.01.3 = ajout réalisation voiture
 
 Lien du projet
 https://gt-steeve.github.io/clubWeb/
